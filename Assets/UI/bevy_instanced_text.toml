@@ -1,5 +1,5 @@
 name = "bevy_instanced_text"
-description = "GPU-instanced text rendering, layout and editing for Bevy UI: editors, terminals, log viewers"
+description = "GPU-instanced text rendering, layout and editing for Bevy UI"
 link = "https://github.com/PoHsuanLai/bevy_instanced_text"
 image = "bevy_instanced_text.png"
 crate = "bevy_instanced_text"
