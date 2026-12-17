@@ -1,0 +1,4 @@
+name = "rustcraft"
+description = "Voxel sandbox game: survival, space travel, WebAssembly mods and online multiplayer"
+link = "https://github.com/rustcraft-dev/rustcraft"
+image = "rustcraft.webp"
