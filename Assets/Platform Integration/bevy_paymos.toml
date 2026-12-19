@@ -1,0 +1,4 @@
+name = "bevy_paymos"
+description = "Paymos Hosted Checkout, webhook verification, and ECS event plugin for Bevy"
+link = "https://github.com/Paymos-labs/bevy-paymos"
+image = "bevy_paymos.png"
