@@ -1,0 +1,5 @@
+name = "chipstream-bevy"
+description = "Retro sound chip playback for Bevy: VGM, MDX, XGM and S98 songs plus effect chips."
+link = "https://github.com/h1romas4/chipstream"
+crate = "chipstream-bevy"
+image = "chipstream-bevy.png"
