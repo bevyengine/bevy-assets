@@ -1,0 +1,5 @@
+name = "bevy_mobile_ads"
+description = "Google AdMob and UMP consent on Android and iOS through the official SDKs"
+link = "https://github.com/veriset-dev/bevy-mobile-ads"
+image = "bevy_mobile_ads.png"
+crate = "bevy_mobile_ads"
