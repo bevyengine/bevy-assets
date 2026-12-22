@@ -1,0 +1,5 @@
+name = "Ferracotta Studio"
+description = "Free Spore-style 3D creature creator with SDF sculpting, shell fur, IK animation, and glTF export"
+link = "https://bobertneek.github.io/Ferracotta/"
+image = "ferracotta.png"
+crate = "ferracotta"
