@@ -1,0 +1,5 @@
+name = "bevy_ferracotta"
+description = "Spore-style 3D creature creator plugin: SDF bodies, fur shells, IK animation, and rigged glTF"
+link = "https://github.com/BobertNeek/Ferracotta"
+image = "bevy_ferracotta.png"
+crate = "bevy_ferracotta"
