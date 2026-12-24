@@ -1,0 +1,3 @@
+name = "bevy-spritesheetgen-loader"
+description = "Load TexturePacker, Aseprite and export.json sprite sheets as an asset and an animation component."
+link = "https://github.com/terror668/bevy-spritesheetgen-loader"
