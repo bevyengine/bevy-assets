@@ -1,0 +1,5 @@
+name = "bevy_blended_tilemap"
+description = "Blend 2D terrain across chunk boundaries on the GPU using Bevy's existing tile data."
+link = "https://github.com/FreddyWordingham/bevy_blended_tilemap"
+image = "bevy_blended_tilemap.webp"
+crate = "bevy_blended_tilemap"
