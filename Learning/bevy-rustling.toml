@@ -1,0 +1,5 @@
+name = "bevy-rustling"
+description = "Rustlings-style course: 224 small broken programs to fix, from a first App to advanced ECS."
+link = "https://github.com/torchrs-oss/bevy-rustling"
+image = "bevy-rustling.png"
+bevy_versions = ["0.20"]
