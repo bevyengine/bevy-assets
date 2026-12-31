@@ -1,4 +1,4 @@
 name = "Berts"
-description = "A work-in-progress clean-room reimplementation of Axis & Allies (2004) and Kohan II: Kings of War"
+description = "Open-source clean-room reimplementation of the RTS engine behind Axis & Allies (2004) and Kohan II"
 link = "https://github.com/openberts/berts"
 image = "berts.jpg"
