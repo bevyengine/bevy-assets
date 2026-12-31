@@ -1,0 +1,3 @@
+name = "Two readers, one tape"
+description = "Replay a dice log in headless Bevy 0.20 and test two message readers at different batch sizes."
+link = "https://poyeshsoftware.github.io/board-study-lab/roll-replay/"
